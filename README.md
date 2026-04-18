@@ -25,5 +25,4 @@ Este sistema simula o controle básico de estoque e vendas de uma cantina acadê
 ## ✒️ Autor
 
 - **Samuel Mendes da Costa Filho**
-- **Matrícula:** 20241115109
 - **LinkedIn:** [Perfil LinkedIn](https://www.linkedin.com/in/samuel-cardoso-026487149)

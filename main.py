@@ -1,6 +1,5 @@
 # Ficha de Identificação
 # Aluno: Samuel Mendes da Costa Filho
-# Matrícula: 20241115109
 # Curso: Engenharia de Software (5° semestre) - Centro Universitário Ateneu
 # LinkedIn: www.linkedin.com/in/samuel-cardoso-026487149
 # GitHub: https://github.com/ScriptDev/Cantina.git
